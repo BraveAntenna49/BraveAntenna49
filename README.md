@@ -1,16 +1,32 @@
-## Hi there 👋
+# Hello world, I'm BraveAntenna49 🌱
 
-<!--
-**BraveAntenna49/BraveAntenna49** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Build engineer · Japanese, Hebrew & a bit of Vietnamese
 
-Here are some ideas to get you started:
+I'm a build engineer. Probably reading docs. Writing from Estonia.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+- self-hosting
+- APIs
+
+## About me
+
+- 🎯 Interested in self-hosting and APIs
+- 💬 Ask me about CLI design
+- 📍 Based in Estonia
+- 🔭 Currently building a self-hosted dashboard
+
+## Spoken languages
+
+- Speaks Mandarin, Bulgarian & a bit of Romanian
+
+## Things I build with
+
+- C++ & Python, Python & PyTorch, TypeScript & React, Scala, Zig, Go
+
+## Off-screen
+
+- Enjoys bug bounties
+- Will happily debate editor themes
+
+_Feel free to reach out if something here resonates._
